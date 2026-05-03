@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Your Name</h1>
+
+<!-- NAVIGATION -->
+<div class="nav">
+  <a href="#projects">Projects</a>
+  <a href="#resume">Resume</a>
+  <a href="#audio-books">Audio Books</a>
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+  <h2>About Me</h2>
+  <p>I am passionate about AI, data science, and building real-world projects.</p>
+</div>
+
+<!-- PROJECTS -->
+<div class="section" id="projects">
+  <h2>Projects</h2>
+  <ul>
+    <li>AI Project 1</li>
+    <li>Data Analysis Project</li>
+  </ul>
+</div>
+
+<!-- RESUME -->
+<div class="section" id="resume">
+  <h2>Resume</h2>
+  <a href="resume.pdf" target="_blank">Download Resume</a>
+</div>
+
+<!-- AUDIO BOOKS -->
+<div class="section" id="audio-books">
+  <h2>Audio Books 🎧</h2>
+
+  <!-- BOOK 1 -->
+  <div class="book">
+    <button class="book-title" onclick="toggleBook('book1')">
+      📘 هنر همه فن حریف شدن در احساسات
+    </button>
+
+    <div class="book-content" id="book1">
+      <p> مقدمه و پیش گفتار</p>
+      <audio controls>
+        <source src="مقدمه و پیش گفتار.m4a" type="audio/mpeg">
+      </audio>
+
+      <p>Chapter 2</p>
+      <audio controls>
+        <source src="book1_ch2.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- BOOK 2 -->
+  <div class="book">
+    <button class="book-title" onclick="toggleBook('book2')">
+      📗 Deep Work
+    </button>
+
+    <div class="book-content" id="book2">
+      <p>Chapter 1</p>
+      <audio controls>
+        <source src="book2_ch1.mp3" type="audio/mpeg">
+      </audio>
+
+      <p>Chapter 2</p>
+      <audio controls>
+        <source src="book2_ch2.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
